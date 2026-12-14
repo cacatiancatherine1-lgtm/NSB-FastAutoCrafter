@@ -8,11 +8,13 @@ version = "1.0.0"
 
 repositories {
     mavenCentral()
-    maven("https://repo.papermc.io/repository/maven-public/")
+    maven {
+        url = uri("https://maven.leafmc.one/snapshots/")
+    }
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3-R0.1-SNAPSHOT")
+    compileOnly("cn.dreeam.leaf:leaf-api:26.3.local-SNAPSHOT")
 }
 
 java {
