@@ -1,0 +1,7 @@
+
+name: NSB-FastAutoCrafter
+version: 1.0.0
+main: com.nsb.fastautocrafter.FastAutoCrafterPlugin
+api-version: '26.3'
+description: Fast automatic crafting plugin
+author: NSB
