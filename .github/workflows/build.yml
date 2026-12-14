@@ -1,9 +1,10 @@
 
 name: Build NSB-FastAutoCrafter
 
-'on':
+on:
   push:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
@@ -14,7 +15,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Java 25
+      - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -33,4 +34,3 @@ jobs:
         with:
           name: NSB-FastAutoCrafter
           path: build/libs/*.jar
-
